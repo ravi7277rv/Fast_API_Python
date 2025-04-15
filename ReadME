@@ -1,22 +1,37 @@
-1.You can generate one from your current environment:
-       ->  pip freeze > requirements.txt
+1.First of all create your project folder with the name you want to create your project
+       -> FASTAPI
 
-2.Check that the virtual environment is active (the previous command worked).
-       ->  Get-Command python
+2.Now  -> cd FASTAPI, and then generate a virtual environment for you project so that you can install all libraries inside your projects
 
 3.Activate the new virtual environment so that any Python command you run or package you install uses it.
        -> .venv/Scripts/activate
 
-4.If you are using pip to install packages (it comes by default with Python), you should upgrade it to the latest version.
+4.Check that the virtual environment is active (the previous command worked).
+       ->  Get-Command python
+
+5.If you are using pip to install packages (it comes by default with Python), you should upgrade it to the latest version.
        -> python -m pip install --upgrade pip
 
-5.Install the FastAPI
-       -> pip install "fastapi[standard]"
+6.Now Install the FastAPI
+       -> pip install "fastapi[standard]" 
+       -> pip install bcrypt
+       -> pip install psycopg2
+       -> pip install python-dotenv
+       -> pip install SQLAlchemy
 
-6.Running the app whene ever change in the application 
+7.Create the folder structure for your CodeBase and the files for them which you want to create inside the respective folders.
+       folders :- controllers, routes, models, schemas, database
+       files   :- app.py, .gitignore, ReadME, .env
+
+8.You can generate the requiremets.txt file, one from your current environment using this cmd:
+       ->  pip freeze > requirements.txt
+
+9.If you have this requiements.txt file inside your project then you can install the 
+
+10.Running the app whene ever change in the application 
        -> uvicorn app:app --reload
 
-7.try using --lifespan off in your Uvicorn command to disable the lifespan feature:
+11.try using --lifespan off in your Uvicorn command to disable the lifespan feature:
        ->uvicorn app:app --reload --lifespan off
 
 
