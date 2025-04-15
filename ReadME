@@ -1,0 +1,66 @@
+1.You can generate one from your current environment:
+       >  pip freeze > requirements.txt
+
+2.Check that the virtual environment is active (the previous command worked).
+       >  Get-Command python
+
+3.Activate the new virtual environment so that any Python command you run or package you install uses it.
+       > .venv/Scripts/activate
+
+4.If you are using pip to install packages (it comes by default with Python), you should upgrade it to the latest version.
+       > python -m pip install --upgrade pip
+
+5.Install the FastAPI
+       > pip install "fastapi[standard]"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
