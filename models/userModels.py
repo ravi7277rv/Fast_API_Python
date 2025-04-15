@@ -1,3 +1,4 @@
+# Importing the Libraries and the modules
 import enum
 from datetime import datetime
 
@@ -12,12 +13,14 @@ from sqlalchemy import (
     String,
     Text,
 )
-from sqlalchemy.orm import declarative_base, relationship
 
-Base = declarative_base()
-custom_schema = ""
+from database.db import Base
+
+# Defining the custom schema
+custom_schema = "fast_api"
 
 
+# Defining the User models
 class User(Base):
     __tablename__ = "users"
     __table_args__ = {"schema": custom_schema}
@@ -30,7 +33,7 @@ class User(Base):
     last_name = Column(String(50), nullable=True)
     date_of_birth = Column(Date, nullable=True)
     role = Column(String, default="user", nullable=False)
-    is_active = Column(Boolean, default=True)
+    is_active = Column(Boolean, default=False)
     is_verified = Column(Boolean, default=False)
     created_at = Column(DateTime, default=datetime.utcnow, nullable=False)
     updated_at = Column(
