@@ -38,4 +38,4 @@ app.include_router(userRoutes.router)
 # Optional root path
 @app.get("/")
 def root():
-    return {"message": "Welcome to the FastAPI Bro!"}
+    return {"message": "Welcome to the FastAPI Bro! Your ci/cd is working from github"}
