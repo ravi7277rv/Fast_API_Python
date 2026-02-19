@@ -21,7 +21,7 @@ origins = os.getenv("ALLOWED_ORIGINS", "").split(",")
 app = FastAPI(title="FastAPI Application")
 
 
-# Enable CORS
+# Enable CORS./
 app.add_middleware(
     CORSMiddleware,
     allow_origins=origins,  # List of frontend domains
@@ -38,4 +38,4 @@ app.include_router(userRoutes.router)
 # Optional root path
 @app.get("/")
 def root():
-    return {"message": "Welcome to the FastAPI Bro! Your ci/cd is working from github"}
+    return {"message": "Welcome to the FastAPI Bro! Your ci/cd checking is working from github"}
