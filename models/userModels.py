@@ -31,7 +31,7 @@ class User(Base):
     password_hash = Column(String(128), nullable=False)
     first_name = Column(String(50), nullable=True)
     last_name = Column(String(50), nullable=True)
-    date_of_birth = Column(Date, nullable=True)
+    date_of_birth = Column(String, nullable=True)
     role = Column(String, default="user", nullable=False)
     is_active = Column(Boolean, default=False)
     is_verified = Column(Boolean, default=False)
