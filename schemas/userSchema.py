@@ -51,3 +51,8 @@ class UserUpdate(BaseModel):
 
     class Config:
         from_attributes = True
+
+
+class LoginUser(BaseModel):
+    email: EmailStr
+    password: str
